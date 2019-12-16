@@ -10,7 +10,8 @@ tenant：ocichina001   compartment : felix-sandbox
 - client-app1
 - client-app2 
 ### Siebel应用主机 shape: 
-- siebel-app1 
+- siebel-app1:
+>Oracle Linux 6.10，shape VM2.4,公网IP:140.238.246.45 内网IP：10.0.0.16 
 - siebel-app2
 - siebel-app3
 - siebel-app4 
