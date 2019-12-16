@@ -26,4 +26,6 @@ Export done in AL32UTF8 character set and AL16UTF16 NCHAR character set
 ```
 
  
-
+---------------------------------
+### 参考链接
+- [Siebel installation guide](https://docs.oracle.com/cd/E74890_01/books/SiebInstUNIX/SiebInstUNIXTOC.html)
