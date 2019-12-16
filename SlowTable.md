@@ -5,7 +5,8 @@
 exp direct=y recordlength=65535 buffer=104857600 file=db-e57.dmp log=exp-e57.log feedback=10000 tables = SIEBEL.S_AUDIT_READ query=\"where ROW_ID like '%A'\" &
 exp direct=y recordlength=65535 buffer=104857600 file=db-e186.dmp log=exp-e186.log feedback=10000 tables = SIEBEL.S_AUDIT_ITEM
 ```
-
-select count(*) from SIEBEL.S_AUDIT_READ where ROW_ID like 1%
-
-select * from user_indexes where table_name=upper('S_AUDIT_READ')
+### 查看表的大小
+>SELECT segment_name AS TABLENAME,round(BYTES/1024/1024,2) FROM dba_segments WHERE segment_name='S_AUDIT_READ'; 
+- 125G
+>SELECT segment_name AS TABLENAME,round(BYTES/1024/1024,2) FROM dba_segments WHERE segment_name='S_AUDIT_ITEM'; 
+- 42G
