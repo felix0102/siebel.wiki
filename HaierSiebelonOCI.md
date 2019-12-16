@@ -16,6 +16,14 @@ tenant：ocichina001   compartment : felix-sandbox
 - siebel-app4 
 
 
+--------------------------------
+
+### 在AWS的数据库版本信息
+```
+Oracle Database 12c Enterprise Edition Release 12.1.0.2.0 - 64bit Production
+With the Partitioning, OLAP, Advanced Analytics and Real Application Testing options
+Export done in AL32UTF8 character set and AL16UTF16 NCHAR character set
+```
 
  
 
