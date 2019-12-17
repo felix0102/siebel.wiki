@@ -8,8 +8,13 @@ exp direct=y recordlength=65535 buffer=104857600 file=db-e186.dmp log=exp-e186.l
 ### 查看表的大小
 >SELECT segment_name AS TABLENAME,round(BYTES/1024/1024,2) FROM dba_segments WHERE segment_name='S_AUDIT_READ'; 
 - 125G
+>select count(*) from SIEBEL.S_AUDIT_READ;
+- 83410421
 >SELECT segment_name AS TABLENAME,round(BYTES/1024/1024,2) FROM dba_segments WHERE segment_name='S_AUDIT_ITEM'; 
 - 42G
+
+>select count(*) from SIEBEL.S_AUDIT_ITEM;
+- 102450812
 
 ### ORACLE中查询第n条到第m条的数据记录的方法
 ```
