@@ -3,7 +3,7 @@
 tenant：ocichina001   compartment : felix-sandbox
 
 ### 数据库环境：DBCS 18C
-
+- node1 sqlplus system/password@152.67.7.169:1521/DB1205_bom1gj.subnet.vcn.oraclevcn.com
 ### 数据库环境：DBCS 12C
 
 ### 压力测试客户端主机 shape
