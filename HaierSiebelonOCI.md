@@ -13,6 +13,7 @@ tenant：ocichina001   compartment : felix-sandbox
 - siebel-app1:
 >Oracle Linux 6.10,公网IP:140.238.246.45 内网IP：10.0.0.16 
 - siebel-app2
+>Oracle Linux 6.10,公网IP:140.238.162.2 内网IP：10.0.0.17
 - siebel-app3
 - siebel-app4 
 
