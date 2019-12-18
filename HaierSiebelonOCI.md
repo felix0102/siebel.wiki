@@ -6,10 +6,12 @@ tenant：ocichina001   compartment : felix-sandbox
 - node1 sqlplus system/password@152.67.7.169:1521/DB1205_bom1gj.subnet.vcn.oraclevcn.com
 ### 数据库环境：DBCS 12C
 
-### 压力测试客户端主机 shape
+### 压力测试客户端主机 shape VM2.4
 - client-app1
+>Oracle Linux 7.7,公网IP:140.238.241.198 内网IP：10.0.0.20  
 - client-app2 
-### Siebel应用主机 shape shape VM2.4: 
+>Oracle Linux 7.7,公网IP:140.238.243.148 内网IP：10.0.0.21  
+### Siebel应用主机 shape VM2.4: 
 - siebel-app1:
 >Oracle Linux 6.10,公网IP:140.238.246.45 内网IP：10.0.0.16 
 - siebel-app2
