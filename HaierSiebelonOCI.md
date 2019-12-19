@@ -6,6 +6,16 @@ tenant：ocichina001   compartment : felix-sandbox
 - node1 sqlplus system/password@152.67.7.169:1521/DB1205_bom1gj.subnet.vcn.oraclevcn.com
 ### 数据库环境：DBCS 12C
 - sqlplus system/HaierHaier__123@140.238.161.13:1521/haier12c.haier.com
+```
+HAIER12C =
+  (DESCRIPTION =
+    (ADDRESS = (PROTOCOL = TCP)(HOST = db12cbm52.subnet.vcn.oraclevcn.com)(PORT = 1521))
+    (CONNECT_DATA =
+      (SERVER = DEDICATED)
+      (SERVICE_NAME = haier12c.haier.com)
+    )
+  )
+```
 
 ### 压力测试客户端主机 shape VM2.4
 - client-app1
