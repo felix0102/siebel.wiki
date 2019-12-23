@@ -26,7 +26,7 @@ HAIER12C =
 - siebel-app1:
 >Oracle Linux 7.7,公网IP: 140.238.252.123 内网IP：10.0.0.26 
 - siebel-app2
->Oracle Linux 7.7,公网IP:140.238.162.2 内网IP：10.0.0.17
+>Oracle Linux 7.7,公网IP: 140.238.228.179 内网IP：10.0.0.28
 - siebel-app3
 - siebel-app4 
 
