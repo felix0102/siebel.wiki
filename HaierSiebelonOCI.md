@@ -24,7 +24,7 @@ HAIER12C =
 >Oracle Linux 7.7,公网IP:140.238.243.148 内网IP：10.0.0.21  
 ### Siebel应用主机 shape VM2.4: 
 - siebel-app1:
->Oracle Linux 6.10,公网IP:140.238.246.45 内网IP：10.0.0.16 
+>Oracle Linux 6.10,公网IP: 140.238.252.123 内网IP：10.0.0.26 
 - siebel-app2
 >Oracle Linux 6.10,公网IP:140.238.162.2 内网IP：10.0.0.17
 - siebel-app3
