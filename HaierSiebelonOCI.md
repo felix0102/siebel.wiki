@@ -1,9 +1,5 @@
-### 请在内部OCI环境的如下的compartment配置测试环境：
+## Haier Siebel on OCI POC ENV
 
-tenant：ocichina001   compartment : felix-sandbox
-
-### 数据库环境：DBCS 18C
-- node1 sqlplus system/password@152.67.7.169:1521/DB1205_bom1gj.subnet.vcn.oraclevcn.com
 ### 数据库环境：DBCS 12C
 - sqlplus system/HaierHaier__123@140.238.161.13:1521/haier12c.haier.com
 ```
