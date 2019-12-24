@@ -25,6 +25,8 @@ HAIER12C =
 >Oracle Linux 7.7,公网IP: 140.238.228.179 内网IP：10.0.0.28
 - siebel-app3
 - siebel-app4 
+- siebel-app-win-1
+>Windows 2016 standard,公网IP: 152.67.3.194 内网IP:10.0.0.32
 
 
 --------------------------------
