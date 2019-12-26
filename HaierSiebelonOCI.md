@@ -15,7 +15,7 @@ HAIER12C =
 
 ### 压力测试客户端主机 shape VM2.4
 - client-app1
->Oracle Linux 7.7,公网IP: 140.238.231.212 内网IP：10.0.0.27  
+>Oracle Linux 7.7,公网IP: 140.238.252.127 内网IP：10.0.0.20  
 - client-app2 
 >Oracle Linux 7.7,公网IP:140.238.243.148 内网IP：10.0.0.21  
 ### Siebel应用主机 shape VM2.4: 
